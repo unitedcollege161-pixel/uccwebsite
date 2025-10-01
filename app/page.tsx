@@ -118,7 +118,7 @@ export default function Page() {
                   Explore Offerings
                 </motion.a>
 
-                <motion.a whileHover={{ y: -3 }} whileTap={{ scale: 0.98 }} href="#programs" className="inline-flex items-center gap-2 text-sm text-white/90 px-3 py-2 rounded-lg">Admission Enquiry</motion.a>
+                {/* <motion.a whileHover={{ y: -3 }} whileTap={{ scale: 0.98 }} href="#programs" className="inline-flex items-center gap-2 text-sm text-white/90 px-3 py-2 rounded-lg">Admission Enquiry</motion.a> */}
               </motion.div>
             </div>
           </div>

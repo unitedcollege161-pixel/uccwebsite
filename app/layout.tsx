@@ -35,23 +35,6 @@ export const metadata: Metadata = {
     icon: "/logo.png", // put favicon in /public
     apple: "/hero.jpg",
   },
-  openGraph: {
-    type: "website",
-    url: "https://uccwebsite.vercel.app", // replace with real domain
-    title: "United Community College – Handwara",
-    description:
-      "Transforming lives through education, trades, and cultural preservation. Free training for underprivileged & disabled learners.",
-    siteName: "United Community College",
-    images: [
-      {
-        url: "/hero.jpg", // should be a nice preview image
-        width: 1200,
-        height: 630,
-        alt: "United Community College Campus",
-      },
-    ],
-    locale: "en_IN",
-  },
   alternates: {
     canonical: "https://yourdomain.com",
   },
